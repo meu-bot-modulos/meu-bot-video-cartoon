@@ -16,7 +16,7 @@ veio junto. Os outros Estúdios têm repositório próprio: [tela](https://githu
 ## Instalar colando o link
 
 1. No meu-bot, abra **Módulos › Meus módulos › Importar pelo link**.
-2. Cole `https://github.com/diegofornalha/meu-bot-video-cartoon`.
+2. Cole `https://github.com/meu-bot-modulos/meu-bot-video-cartoon`.
 3. Confira a prévia (nome, descrição, requisitos, porta 8865, versão e commit) e clique em **Instalar**.
 4. Abra o **Estúdio de vídeo** e escreva sobre o que é o vídeo.
 
@@ -33,7 +33,7 @@ soundfile e OpenCV, em `<dados>/.venv`, com `uv` ou `python3`).
 ## Rodar pelo terminal
 
 ```sh
-git clone https://github.com/diegofornalha/meu-bot-video-cartoon
+git clone https://github.com/meu-bot-modulos/meu-bot-video-cartoon
 cd meu-bot-video-cartoon
 sh modulo/instalar.sh          # sobe o Estúdio em http://127.0.0.1:8865
 sh modulo/testar.sh            # termina em teste=ok
