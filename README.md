@@ -7,11 +7,11 @@ avaliação sua vai para a memória de gostos, que o agente lê antes de propor 
 
 Módulo `video-cartoon`, página **Estúdio de vídeo** em `127.0.0.1:8865`. Antes morava na raiz do
 [meu-bot-video](https://github.com/diegofornalha/meu-bot-video) (`modulo/`, `pagina/`, `estilos/`, `gostos/`…); o histórico
-veio junto. Os outros Estúdios têm repositório próprio: [tela](https://github.com/diegofornalha/meu-bot-video-tela),
-[generativo](https://github.com/diegofornalha/meu-bot-video-generativo),
-[folhas](https://github.com/diegofornalha/meu-bot-video-folhas), [cinema](https://github.com/diegofornalha/meu-bot-video-cinema),
-[fantasia](https://github.com/diegofornalha/meu-bot-video-fantasia) e
-[colagem](https://github.com/diegofornalha/meu-bot-video-colagem).
+veio junto. Os outros Estúdios têm repositório próprio: [tela](https://github.com/meu-bot-modulos/meu-bot-video-tela),
+[generativo](https://github.com/meu-bot-modulos/meu-bot-video-generativo),
+[folhas](https://github.com/meu-bot-modulos/meu-bot-video-folhas), [cinema](https://github.com/meu-bot-modulos/meu-bot-video-cinema),
+[fantasia](https://github.com/meu-bot-modulos/meu-bot-video-fantasia) e
+[colagem](https://github.com/meu-bot-modulos/meu-bot-video-colagem).
 
 ## Instalar colando o link
 
