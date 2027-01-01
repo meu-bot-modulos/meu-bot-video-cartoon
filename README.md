@@ -1,5 +1,7 @@
 # meu-bot-video-cartoon
 
+[![MBP 1](https://img.shields.io/badge/MBP-1-2f6feb)](https://github.com/meu-bot-modulos/meu-bot-protocol)
+
 O **Vídeo cartoon** do [meu-bot](https://github.com/diegofornalha/meu-bot): vídeos curtos de divulgação em estilo cartoon
 3D (e nos outros estilos do catálogo), da ideia ao MP4: ideia, história, roteiro, som e render, parando para pedir o seu OK em cada
 etapa. O jeito é o do meu-bot: **você escreve uma frase, o agente faz o trabalho**, e nada segue sem o seu OK. Cada
